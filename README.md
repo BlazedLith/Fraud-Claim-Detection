@@ -113,12 +113,6 @@ y_pred = (model.predict_proba(X_test)[:, 1] > 0.1).astype(int)
 
 The model prioritizes catching fraudulent claims (high recall) over minimizing false alarms (moderate precision). This is intentional, as missed fraud is more costly than investigating some legitimate claims. The 29% precision still provides investigators with a manageable workload.
 
-## Team
-
-- **Abrar Nasir Jaffari** - Founder & CEO, Technical Vision
-- **Wasiq Amir** - Blockchain Lead, Data Science
-- **Noshair Wan Ahmad** - Cybersecurity Researcher, Adversarial Defense
-
 ## Challenges Addressed
 
 - Severe class imbalance (far more legitimate claims than fraudulent ones)
